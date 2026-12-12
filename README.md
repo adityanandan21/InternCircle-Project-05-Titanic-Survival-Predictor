@@ -6,7 +6,7 @@ The project uses a **Decision Tree Classifier** trained on the Titanic dataset a
 
 ## 🌐 Live Demo
 
-**[Click here to try the Titanic Survival Predictor](YOUR_STREAMLIT_APP_URL)**
+**[Click here to try the Titanic Survival Predictor](https://interncircle-project-05-titanic-survival-predictor-vmsfhf2yase.streamlit.app/)**
 
 > Replace `YOUR_STREAMLIT_APP_URL` with your actual Streamlit deployment URL.
 
